@@ -1,0 +1,53 @@
+1. Movie App
+A movie browsing application that helps users search and explore movies.
+- Search bar to find movies.
+- Infinite scrolling to load more movies.
+- API integration to fetch movie details.
+
+
+2. Notes App
+A note-taking application that helps users create and manage personal notes.
+- Create and save notes.
+- Edit and delete existing notes.
+- Search notes easily.
+- Manage notes using CRUD operations.
+- Learned state management and data handling.
+
+
+3. Student App
+A student management application that helps manage student information and records.
+- Add new student details.
+- View the list of students.
+- Update existing student information.
+- Delete student records.
+- Learned CRUD operations, API integration and global state management.
+
+
+A. Routing
+1. Helps navigate between different pages.
+2. Connects multiple pages within an application.
+3. Uses React Router for navigation.
+4. Supports dynamic routes.
+5. Allows smooth page transitions without reloading.
+
+
+B. Global State Management
+1. Shares data between multiple components.
+2. Maintains a common application state.
+3. Avoids unnecessary prop drilling.
+4. Keeps data consistent across pages.
+5. Updates components when shared data changes.
+
+
+C. API Integration
+1. Connects frontend with backend services.
+2. Fetches data from external sources.
+3. Sends data to a server.
+4. Handles API responses and errors.
+5. Supports CRUD operations through APIs.
+
+
+D. Authentication System
+1. Allows users to register and log in.
+2. Verifies user credentials.
+3. Provides secure access to users.
