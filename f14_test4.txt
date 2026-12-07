@@ -1,0 +1,45 @@
+NOTES APP 
+Q1. Which files are there in the Notes App?
+Ans. The app contains these files:
+1. main.jsx
+2. StudentApp.jsx
+3. Home.jsx
+4. AddForm.jsx
+5. UpdateForm.jsx
+6. useStudentStore.js
+7. supabaseClient.js
+8. index.css
+
+
+Q2. What is the use of these files?
+Ans.
+1. main.jsx: Starts the application and sets up routing.
+2. StudentApp.jsx: Contains the main app component.
+3. Home.jsx: Displays the home page.
+4. AddForm.jsx: Adds new student records.
+5. UpdateForm.jsx: Edits student records.
+6. useStudentStore.js: Manages data and application state.
+7. supabaseClient.js: Connects the app to Supabase.
+8. index.css: Contains the app's styling.
+
+
+Q3. What is written in each file?
+Ans.
+- StudentApp.jsx: Handles the main student app.
+- Home.jsx: Displays the home page.
+- AddForm.jsx: Takes student details like roll number, name, section and marks.
+- UpdateForm.jsx: Allows users to edit student details.
+- useStudentStore.js: Contains functions to add, view, update and delete records.
+- supabaseClient.js: Sets up the Supabase connection.
+- index.css: Contains CSS code for design and layout.
+
+Q4. Explain the flow of the system.
+
+Ans.
+1. The application starts from main.jsx.
+2. The user opens the home or login page.
+3. The user logs in using Supabase Authentication.
+4. Student records are fetched from Supabase.
+5. The user can add, view, update or delete records.
+6. Zustand manages the application state.
+7. Supabase stores the updated data.
