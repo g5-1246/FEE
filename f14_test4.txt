@@ -11,39 +11,52 @@ Ans. The app contains these files:
 8. index.css
 9. session.jsx
 10. SignIn.jsx
-11 SignUp.jsx
-12 Protected.jsx
-
+11. SignUp.jsx
+12. Protected.jsx
 
 Q2. What is the use of these files?
 Ans.
 1. main.jsx: Starts the application and sets up routing.
 2. StudentApp.jsx: Contains the main app component.
-3. Home.jsx: Displays the home page.
+3. Home.jsx: Displays the home page and student records.
 4. AddForm.jsx: Adds new student records.
-5. UpdateForm.jsx: Edits student records.
-6. useStudentStore.js: Manages data and application state.
+5. UpdateForm.jsx: Edits existing student records.
+6. useStudentStore.js: Manages data and application state using Zustand.
 7. supabaseClient.js: Connects the app to Supabase.
 8. index.css: Contains the app's styling.
-
-
+9. session.jsx: Checks and maintains the user's login session.
+10. SignIn.jsx: Allows existing users to log in.
+11. SignUp.jsx: Allows new users to create an account.
+12. Protected.jsx: Protects private routes from unauthorized access.
 Q3. What is written in each file?
-Ans.
-- StudentApp.jsx: Handles the main student app.
-- Home.jsx: Displays the home page.
-- AddForm.jsx: Takes student details like roll number, name, section and marks.
-- UpdateForm.jsx: Allows users to edit student details.
-- useStudentStore.js: Contains functions to add, view, update and delete records.
-- supabaseClient.js: Sets up the Supabase connection.
-- index.css: Contains CSS code for design and layout.
 
+Ans.
+- main.jsx: Imports required components, sets up routing and renders the application.
+- StudentApp.jsx: Handles the main student application layout and navigation.
+- Home.jsx: Displays the home page and student records.
+- AddForm.jsx: Takes student details like roll number, name, section and marks.
+- UpdateForm.jsx: Allows users to edit existing student details.
+- useStudentStore.js: Contains functions to add, view, update and delete records using Zustand and Supabase.
+- supabaseClient.js: Sets up the Supabase connection using project URL and API key.
+- index.css: Contains CSS code for design and layout.
+- session.jsx: Checks the current authentication session and maintains login status.
+- SignIn.jsx: Contains the login form and handles user authentication.
+- SignUp.jsx: Contains the registration form and handles new user registration.
+- Protected.jsx: Checks whether the user is authenticated and redirects unauthorized users to the login page.
 Q4. Explain the flow of the system.
 
 Ans.
 1. The application starts from main.jsx.
 2. The user opens the home or login page.
-3. The user logs in using Supabase Authentication.
-4. Student records are fetched from Supabase.
-5. The user can add, view, update or delete records.
-6. Zustand manages the application state.
-7. Supabase stores the updated data.
+3. The user can register using SignUp.jsx.
+4. The user logs in using SignIn.jsx and Supabase Authentication.
+5. session.jsx checks the user's authentication session.
+6. Protected.jsx protects private routes.
+7. Student records are fetched from Supabase.
+8. Home.jsx displays the student records.
+9. AddForm.jsx allows users to add new student records.
+10. UpdateForm.jsx allows users to edit existing records.
+11. The user can also delete student records.
+12. Zustand manages the application state.
+13. Supabase stores and retrieves the updated data.
+14. StudentApp.jsx manages the main application layout and navigation.
