@@ -9,6 +9,10 @@ Ans. The app contains these files:
 6. useStudentStore.js
 7. supabaseClient.js
 8. index.css
+9. session.jsx
+10. SignIn.jsx
+11 SignUp.jsx
+12 Protected.jsx
 
 
 Q2. What is the use of these files?
